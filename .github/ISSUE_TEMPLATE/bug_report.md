@@ -23,24 +23,23 @@ A clear and concise description of what you expected to happen.
 **Screenshots**
 If applicable, add screenshots to help explain your problem.
 
-**Hardware (please complete the following information):**
- - *Device*: `Raspberry Xb+`
- - *OS*: `Raspbian vXX` [use command *lsb_release -a*]
- - *Architecture*: `armvX` [use command *uname -a*]
+**Studio**
+ - *Version*: `2026.12.X` [shown at the bottom of the Studio sidebar]
+ - *Hosting*: `Obscreen Cloud` or `Docker`
+ - *Server* (Docker only): `Debian 13, x86_64` [use command *uname -m*]
 
-**Sofware (please complete the following information):**
- - *Obscreen version*: `v1.XX`
- - *Installation method*: `Docker` or `System`
- - *Browser*: `Chromium` or `Chrome`
- - *Player method*: `Systemd with obscreen-player.service` or `Manually`
+**Player**
+ - *Platform*: `Android`, `Android TV`, `Fire TV`, `Obscreen OS`, `Windows`, `macOS`, `Linux`, `LG webOS`, `Samsung Tizen` or `Web browser`
+ - *Player version*: `2026.12.X` [player menu > About]
+ - *Device*: `Raspberry Pi 5`, `Fire TV Stick 4K`, `LG 55UH5J`...
 
 **Additional context**
 Add any other context about the problem here.
 
 **Extra (Recommended)**
-You can send us a backup of your data to help speed up the debugging process. Please ensure that no sensitive data is included in your slides and follow these steps:
+With a self-hosted Studio, you can send us a backup of your data to help speed up the debugging process. Please ensure that no sensitive data is included in your slides, then from your installation folder:
 ```bash
-cd obscreen
-tar -vcf data.tar data/
+cd ~/obscreen
+sudo tar -vcf data.tar data/
 ```
 Afterward, attach the `data.tar` file to your issue attachment.
