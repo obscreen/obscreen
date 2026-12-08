@@ -196,7 +196,7 @@ holds what is public:
   other users.
 - [Issues](https://github.com/obscreen/obscreen/issues/new/choose) for bugs
   and feature requests.
-- [hello@obscreen.io](mailto:hello@obscreen.io) or the
+- [hello@obscreen.com](mailto:hello@obscreen.com) or the
   [contact form](https://obscreen.com/contact-us) for anything else.
 
 <div align="center">
