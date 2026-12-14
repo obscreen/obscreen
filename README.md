@@ -50,7 +50,7 @@
         <a href="https://obscreen.com/players/linux" title="Linux"><img alt="Linux" src="docs/img/platforms/linux.png" width="40" height="40" /></a>
         <a href="https://obscreen.com/players/lg-webos" title="LG webOS"><img alt="LG webOS" src="docs/img/platforms/lg_web_os.png" width="40" height="40" /></a>
         <a href="https://obscreen.com/players/samsung-tizen" title="Samsung Tizen"><img alt="Samsung Tizen" src="docs/img/platforms/tizen_os.png" width="40" height="40" /></a>
-        <a href="https://obscreen.com/players/web-browser" title="Web browser"><img alt="Web browser" src="docs/img/platforms/web.png" width="40" height="40" /></a>
+        <a href="https://obscreen.com/players/web-browser" title="Web browser"><img alt="Web browser" src="docs/img/platforms/chrome.png" width="40" height="40" /></a>
         </sub>
       </td>
     </tr>
