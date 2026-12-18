@@ -56,10 +56,7 @@
     </tr>
   </table>
 
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/img/screenshots/composition-dark.webp" />
-    <img src="docs/img/screenshots/composition-light.webp" alt="The composition editor of the Studio, laying out a restaurant menu wall from several contents" />
-  </picture>
+  <img src="docs/img/cover.png" alt="Obscreen, digital signage that keeps playing, even when the network drops: a restaurant menu wall playing on a screen" />
 </div>
 
 ---
