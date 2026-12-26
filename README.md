@@ -31,10 +31,18 @@
     <a href="https://demo.obscreen.com/login?username=admin&password=admin"><strong>Live demo</strong></a>
   </p>
 
+  <h3>Install the Studio with one command</h3>
+
+```bash
+curl -fsSL https://obscreen.com/install.sh | bash
+```
+
+  <p><sub>On a Linux server or a Raspberry Pi. It sets up Docker if needed, then starts the Studio.</sub></p>
+
   <table>
     <tr>
       <td><strong>Studio</strong><br /><sup>In&nbsp;our&nbsp;cloud&nbsp;or&nbsp;on&nbsp;your&nbsp;server</sup></td>
-      <td><a href="https://docs.obscreen.com/install/studio-server/obscreen-cloud">Obscreen Cloud</a>, or <code>docker compose up -d</code> with <a href="./docker-compose.yml"><code>docker-compose.yml</code></a></td>
+      <td><a href="https://docs.obscreen.com/install/studio-server/obscreen-cloud">Obscreen Cloud</a>, or <a href="#self-hosted-with-docker">Docker on your server</a></td>
     </tr>
     <tr>
       <td><strong>Players</strong><br /><sup>On&nbsp;every&nbsp;screen</sup></td>
@@ -129,8 +137,26 @@ address by email. You only install players.
 
 ### Self-hosted with Docker
 
-On a Linux server (x86_64, ARM64 or ARMv7, a Raspberry Pi 4 or 5 works) with
-Docker and its Compose plugin:
+On a Linux server (x86_64, ARM64 or ARMv7, a Raspberry Pi 4 or 5 works):
+
+```bash
+curl -fsSL https://obscreen.com/install.sh | bash
+```
+
+[`install.sh`](./install.sh) installs Docker if it is missing, creates
+`~/obscreen` with a compose file and a random secret key, then starts the
+Studio. Run it again to update: your settings, data and license are kept.
+
+To choose another folder or port:
+
+```bash
+curl -fsSL https://obscreen.com/install.sh | OBSCREEN_INSTALL_DIR=/opt/obscreen OBSCREEN_PORT=8080 bash
+```
+
+<details>
+<summary>Install without the script</summary>
+
+With Docker and its Compose plugin already installed:
 
 ```bash
 mkdir -p ~/obscreen/data ~/obscreen/license && cd ~/obscreen
@@ -138,6 +164,8 @@ curl -fsSL https://raw.githubusercontent.com/obscreen/obscreen/master/docker-com
 sed -i "s/ANY_SECRET_KEY_HERE/$(openssl rand -hex 32)/" docker-compose.yml
 docker compose up -d
 ```
+
+</details>
 
 Open `http://<server-ip>:5000`. At the first start the Studio asks for your
 license file: get one on the [pricing page](https://obscreen.com/pricing),
@@ -179,8 +207,8 @@ holds what is public:
 - [Releases](https://github.com/obscreen/obscreen/releases) of the Studio,
   also published as the [`obscreen/obscreen`](https://hub.docker.com/r/obscreen/obscreen)
   Docker image;
-- [`docker-compose.yml`](./docker-compose.yml), downloaded by the Docker
-  install above;
+- [`install.sh`](./install.sh), served by `obscreen.com/install.sh`, and the
+  [`docker-compose.yml`](./docker-compose.yml) it downloads;
 - [`system/client`](./system/client) and [`extensions`](./extensions), the
   installer of the [browser player for Raspberry Pi OS](https://docs.obscreen.com/install/player-client/raspberry-pi#option-2-browser-player-on-raspberry-pi-os)
   and the files it downloads;
