@@ -69,6 +69,11 @@ curl -fsSL https://obscreen.com/install.sh | bash
 
 ---
 
+**Obscreen is digital signage software that you can self-host with Docker or use
+as a managed cloud service.** It shows images, videos, web pages, menus and
+dashboards on TVs and monitors, managed from one web app. It is proprietary
+software, with a free Solo plan for one screen and personal use.
+
 Obscreen has two parts. The **Studio** is the web app where you manage
 content, playlists, schedules, screens and users. The **Player** runs on each
 screen, downloads what it has to show and plays it on its own, so a network
@@ -198,6 +203,29 @@ Install the player, then pair it with the PIN code it shows. The
 [player guide](https://docs.obscreen.com/install/player-client) has every
 platform, and [Get started](https://docs.obscreen.com/install) the full path
 from a new Studio to a first screen.
+
+## Questions
+
+**Can I run Obscreen on my own server, without a cloud subscription?**
+Yes. The Studio runs with Docker on a Linux server or a Raspberry Pi, and your
+content stays on it. Paid self-hosted plans are a one-time license with two
+screens included; more screens are billed monthly. The server needs internet
+access to check its license, and an offline mode is available on request.
+
+**Is Obscreen open source?**
+No. It is proprietary software that you can host yourself. If your project
+requires open source, look at Xibo Community Edition, Anthias or Concerto. Our
+[self-hosted digital signage guide](https://obscreen.com/blog/self-hosted-digital-signage-on-premise-guide)
+compares them with Obscreen.
+
+**Is it free?**
+The Solo plan is free for one screen and personal use. A business needs a paid
+plan, and can try a self-hosted one for 7 days without a credit card. See the
+[prices](https://obscreen.com/pricing).
+
+**Does it run on a Raspberry Pi?**
+Yes, both as a server and as a player. [Obscreen OS](https://obscreen.com/players/raspberry-pi)
+turns a Raspberry Pi into a device dedicated to a screen.
 
 ## This repository
 
