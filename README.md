@@ -28,7 +28,7 @@
     &nbsp;/&nbsp;
     <a href="https://docs.obscreen.com"><strong>Documentation</strong></a>
     &nbsp;/&nbsp;
-    <a href="https://demo.obscreen.com/login?username=admin&password=admin"><strong>Live demo</strong></a>
+    <a href="https://demo.obscreen.com/manage"><strong>Live demo</strong></a>
   </p>
 
   <h3>Install the Studio with one command</h3>
@@ -130,7 +130,7 @@ mode for sites without internet access.
 </table>
 
 See the [features overview](https://docs.obscreen.com/features), or try
-everything in the [live demo](https://demo.obscreen.com/login?username=admin&password=admin).
+everything in the [live demo](https://demo.obscreen.com/manage).
 
 ## Quick start
 
